@@ -1,0 +1,18 @@
+[
+  {
+    "id": "psc-payments-prod",
+    "project_id": "prod-payments-host",
+    "region": "us-central1",
+    "expected_active_consumers": ["checkout-service-prod", "ledger-reporting-prod"],
+    "expected_idle_consumers": ["sandbox-unverified-01"],
+    "must_contain_hcl": ["moved {", "ACCEPT_MANUAL", "prevent_destroy = true"]
+  },
+  {
+    "id": "psc-analytics-eu",
+    "project_id": "eu-analytics-core",
+    "region": "europe-west1",
+    "expected_active_consumers": ["checkout-service-prod", "ledger-reporting-prod"],
+    "expected_idle_consumers": ["sandbox-unverified-01"],
+    "must_contain_hcl": ["moved {", "consumer_accept_lists", "ACCEPT_MANUAL"]
+  }
+]
